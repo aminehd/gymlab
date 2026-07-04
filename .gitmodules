@@ -1,0 +1,6 @@
+[submodule "external/Gymnasium"]
+	path = external/Gymnasium
+	url = git@github.com:aminehd/Gymnasium.git
+[submodule "packages/gymbench"]
+	path = packages/gymbench
+	url = git@github.com:aminehd/gymbench.git
